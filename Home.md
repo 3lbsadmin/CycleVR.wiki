@@ -3,12 +3,15 @@ Welcome to the CycleVR wiki!
 To save you from doing all the research here are the sites.
 
 Feather Development board
+[](https://cdn-learn.adafruit.com/assets/assets/000/028/698/original/adafruit_products_2821_iso_demo_01_ORIG.jpg?1448393749).
+What I liked about the board is that it had everything we need.  Its supports a Lipo battery so i didnt have to attach a power cable to the exercise bike!
 
 https://www.adafruit.com/products/2829
 
+
 https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide
 
-
+https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect&hl=en
 
 Library
 https://github.com/adafruit/Adafruit_BluefruitLE_nRF51
