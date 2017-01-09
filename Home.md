@@ -15,10 +15,18 @@ https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect&
 
 https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide
 
-https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect&hl=en
 
 Library
 https://github.com/adafruit/Adafruit_BluefruitLE_nRF51
+
+First run a blink test that comes with Arduino ide.  Its a good idea to run this test with any new microcontroller.
+
+Than run this test. 
+bleuart_datamode.ino
+https://github.com/adafruit/Adafruit_BluefruitLE_nRF51/tree/master/examples/bleuart_datamode
+
+
+You should now be able to find 
 
 feathertester
 
