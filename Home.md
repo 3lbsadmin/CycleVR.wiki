@@ -10,6 +10,8 @@ What I liked about the board is that it had everything we need.  Its supports a 
 
 https://www.adafruit.com/products/2829
 
+Adafruit also has this great app to Make sure you put the latest firmware on your board.  Who knows how long it was sitting on the shelf.
+https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect&hl=en
 
 https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide
 
