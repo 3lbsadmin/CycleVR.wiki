@@ -9,18 +9,12 @@ There are many ways to hook your own exercise bike to one of the CycleVR game.  
 
 You could make arduino with a pushbutton and that would send a signal to your device.  But a bike would be much more fun.
 
-Earlly inspiration for this project. 
+Jan was early inspiration for this project. His site has an awesome of getting the wheel rotation of bike using an Infrared Sensor.
 
-This site here has an awesome of getting the wheel rotation of bike using an Infrared Sensor.  
 https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/
 
 The goal here is to set up the board to communcate to your device and the game.
-Feather Development board
 
-
-What I liked about the board is that it had everything we need.  Its supports a Lipo battery so i didnt have to attach a power cable to the exercise bike!
-
-https://www.adafruit.com/products/2829
 
 Adafruit also has this great app to Make sure you put the latest firmware on your board.  Who knows how long it was sitting on the shelf.
 https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect&hl=en
