@@ -9,27 +9,13 @@ There are many ways to hook your own exercise bike to one of the CycleVR game.  
 
 You could make arduino with a pushbutton and that would send a signal to your device.  But a bike would be much more fun.
 
-Jan was early inspiration for this project. His site has an awesome of getting the wheel rotation of bike using an Infrared Sensor.
+Jan was early inspiration for this project. His site has a great instruction on how to get the wheel rotation of the bike using an Infrared Sensor.
 
 https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/
 
-The goal here is to set up the board to communcate to your device and the game.
+The goal here is to set up the board to communcate to your device.
 
 
-Adafruit also has this great app to Make sure you put the latest firmware on your board.  Who knows how long it was sitting on the shelf.
-https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect&hl=en
-
-https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide
-
-
-Library
-https://github.com/adafruit/Adafruit_BluefruitLE_nRF51
-
-First run a blink test that comes with Arduino ide.  Its a good idea to run this test with any new microcontroller.
-
-Than run this test. 
-bleuart_datamode.ino
-https://github.com/adafruit/Adafruit_BluefruitLE_nRF51/tree/master/examples/bleuart_datamode
 
 
 You should now be able to find 
