@@ -6,6 +6,9 @@ Do you have a stationary bike sitting in your garage? Have an itch to tinker? Sk
 The goal here is to set up the board and a sensor to communicate to your device.
  
 The sensor
+
+You could make arduino with a pushbutton and that would send a signal to your device.  But a bike would be much more fun.
+
 Hall Sensor
 Infrared Sensor
 
