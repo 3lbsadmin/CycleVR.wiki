@@ -1,7 +1,5 @@
 Welcome to the CycleVR wiki!
 
-To save you from doing all the research here are the sites.
-
 There are many ways to hook your own exercise bike to one of the CycleVR game.   Its simple we have to some way get the rotation to the device.  
 
 You could make arduino with a pushbutton and that would send a signal to your device.  But a bike would be much more fun.
