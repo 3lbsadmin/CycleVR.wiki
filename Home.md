@@ -20,7 +20,7 @@ Infrared Sensor
 Its simple we have to some way get the rotation to the device.  
 
 
-Paul Dyan was early inspiration for this project. His site has great instruction on how to get the wheel rotation of the bike using an Infrared Sensor.
+Visit Paul Yan site has great instruction on how to get the wheel rotation of the bike using an Infrared Sensor.
 
 https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/
 
