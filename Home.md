@@ -26,6 +26,10 @@ I have created two VR cycle games that you can play on your exercise bike.
 
 The goal here is to set up the board and a sensor to communicate to your device through bluetooth le.
 
+<p><img style="display: block; margin-left: auto; margin-right: auto;" src="http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/system-diagram.png" alt="system" width="637" height="343" />&nbsp;</p>
+
+
+
 bike - sensor - microcontroller - bluetooth.
 
 The Bike
