@@ -3,12 +3,12 @@
 Do you have a stationary bike sitting in your garage? Have an itch to tinker? SkyCycle was built for the Maker community. With any Arduino compatible microcontroller you can convert any stationary bike into a game controller! There are several ways to convert a bicycle into a game controller for one of our CycleVR game.   
 
 ![Stationary Bike](http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/bike_group_web.png)
+
+I have created to game you can play with your exercise bike.
+
 ![Skycycle_icon](http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/SkyCycle-Icon512.png)
 ![roadcycle](   http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/roadcycle_icon_512.png)
 
-
-![RoadCycle](http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/image00.png)
-![Skycycle](http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/image01.png)
 The goal here is to set up the board and a sensor to communicate to your device through bluetooth le.
 
 bike - sensor - microcontroller - bluetooth.
