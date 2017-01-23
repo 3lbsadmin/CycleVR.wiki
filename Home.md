@@ -4,11 +4,12 @@ Do you have a stationary bike sitting in your garage? Have an itch to tinker? Sk
 <p><img src="http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/bike_group_web.png" alt="" width="674" height="421" />&nbsp;</p>
 I have created two VR cycle games that you can play on your exercise bike. 
 
-<table style="height: 138px;" width="339">
+<table style="height: 298px;" width="335">
 <tbody>
 <tr>
 <td style="text-align: center;"><img src="http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/SkyCycle-Icon512.png" alt="test" width="128" height="128" /></td>
 <td style="text-align: left;">
+<h1><strong>SkyCycle VR</strong></h1>
 <p>Android Download here!</p>
 <p>IOS Coming Soon!</p>
 </td>
@@ -16,6 +17,7 @@ I have created two VR cycle games that you can play on your exercise bike.
 <tr>
 <td style="text-align: center;"><img src="http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/roadcycle_icon_512.png" alt="test" width="128" height="128" /></td>
 <td style="text-align: left;">
+<h1><strong>RoadCycle VR</strong></h1>
 <p>Android Download here!</p>
 <p>IOS Coming Soon!</p>
 </td>
