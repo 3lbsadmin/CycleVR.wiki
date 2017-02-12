@@ -35,21 +35,23 @@ The goal here is to set up the board and a sensor to communicate to your device 
 bike - sensor - microcontroller - bluetooth.
 
 
-what you need?
+What you need?
 
-The Bike
+A stationary bike. This was created to be a bicylce vr experince.
+
 
 You could make arduino with a pushbutton and that would send a signal to your device.  But a bike would be much more fun.
 
-The sensor
+depending on how popular this is i will place a few tutorails on how to convert different bike type to work with cycleVR
 
+The sensor
 
 Hall Effect Sensor
 Infrared Sensor
 
-Its simple we have to some way get the rotation to the device.  
+There are two types of sensors you can use.  Hall effect sensor is a common sensor you will find in most exercise bikes.   
 
-
+I will try to make a tutorial for using an infrared sensor in the future.  Please 
 Visit Paul Yan site has great instruction on how to get the wheel rotation of the bike using an Infrared Sensor.
 
 https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/
