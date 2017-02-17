@@ -1,6 +1,6 @@
 **Welcome to the CycleVR wiki!**
 
-Do you have a stationary bike sitting in your garage? Have an itch to tinker? SkyCycle was built for the Maker community. With any Arduino compatible microcontroller you can convert any stationary bike into a game controller! There are several ways to convert a bicycle into a game controller for one of our CycleVR game.   
+Do you have a stationary bike sitting in your garage? Have an itch to tinker? SkyCycle was built for the Maker community. With any Arduino compatible microcontroller, you can convert any stationary bike into a game controller! There are several ways to convert a bicycle into a game controller for one of our CycleVR game.   
 <p><img src="http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/bike_group_web.png" alt="" width="674" height="421" />&nbsp;</p>
 I have created two VR cycle games that you can play on your exercise bike. 
 
@@ -18,7 +18,7 @@ I have created two VR cycle games that you can play on your exercise bike.
 <td><img src="http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/roadcycle_icon_512.png" alt="test" width="128" height="128" /></td>
 <td>
 <h1><strong>RoadCycle VR</strong></h1>
-<p>Android Download Here!</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.threepounts.RoadCycle">Android Download Here!</p>
 <p>IOS Coming Soon!</p>
 </td>
 </tr>
@@ -26,7 +26,7 @@ I have created two VR cycle games that you can play on your exercise bike.
 </table>
 
 
-The goal here is to set up the board and a sensor to communicate to your device through bluetooth le.
+The goal here is to set up the board and a sensor to communicate to your device through Bluetooth le.
 
 <p><img style="display: block; margin-left: auto; margin-right: auto;" src="http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/system-diagram.png" alt="system" width="637" height="343" />&nbsp;</p>
 
@@ -35,14 +35,14 @@ The goal here is to set up the board and a sensor to communicate to your device 
 bike - sensor - microcontroller - bluetooth.
 
 
-What you need?
+What do you need?
 
-A stationary bike. This was created to be a bicylce vr experince.
+A stationary bike. This was created to be a bicycle VR experience.
 
 
-You could make arduino with a pushbutton and that would send a signal to your device.  But a bike would be much more fun.
+You could make Arduino with a pushbutton and that would send a signal to your device.  But a bike would be much more fun.
 
-depending on how popular this is i will place a few tutorails on how to convert different bike type to work with cycleVR
+depending on how popular this is I will place a few tutorials on how to convert different bike type to work with cycleVR
 
 The sensor
 
