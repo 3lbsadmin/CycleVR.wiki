@@ -37,6 +37,11 @@ bike - sensor - microcontroller - bluetooth.
 
 What do you need?
 
+Boards 
+Bluetooth 4.0  which supports Ble
+I perfered to get a board that included BLE.  Adafruit sell a few boards that include Bluetooth. Feather board.
+Arduino also makes a board the UNO 101 that includes bluetooth.   Include support for both these boards.  
+
 A stationary bike. This was created to be a bicycle VR experience.
 
 
