@@ -45,6 +45,8 @@ Here are are few examples of bikes we converted for CycleVR.
 [Upright Bike](https://github.com/3lbsadmin/CycleVR/wiki/Upright-Bike-with-Pulse)
 [Folding Exercise Peddler](https://github.com/3lbsadmin/CycleVR/wiki/Folding-Exercise-Peddler)
 
+***
+
 The sensor
 
 Hall Effect Sensor
@@ -69,6 +71,8 @@ Visit Paul Yan site has great instruction on how to get the wheel rotation of th
 
 https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/
 
+
+***
 
 Microcontroller
 Bluetooth 4.0  which supports Ble
