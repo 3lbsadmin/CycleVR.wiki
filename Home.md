@@ -51,6 +51,16 @@ depending on how popular this is I will place a few tutorials on how to convert 
 The sensor
 
 Hall Effect Sensor
+
+<table style="height: 150px;" width="500">
+<tbody>
+<tr>
+<td><img src="http://www.eddiecarbin.com/wp/wp-content/uploads/2016/03/71ZhQVuJIAL._SL1500_.jpg" alt="" width="268" height="178" /></td>
+<td><img src="http://www.eddiecarbin.com/wp/wp-content/uploads/2017/02/71VbhjkOjZL._SX522_.jpg" alt="" width="200" height="200" /></td>
+</tr>
+</tbody>
+</table>
+
 Infrared Sensor
 
 There are two types of sensors you can use.  Hall effect sensor is a common sensor you will find in most exercise bikes.   
