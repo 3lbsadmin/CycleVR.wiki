@@ -17,4 +17,5 @@ https://www.amazon.com/Drive-Medical-Exercise-Electronic-RTL10273/dp/B002VWJYSE/
 </tbody>
 </table>
 <p>&nbsp;</p>
-Isyphaol alhcool or Rubbing Alchool is great to remove hot glue from boards
+
+Tip: Isopropyl Alcohol or Rubbing Alcohol is great to loosen hot glue from circuit boards!
