@@ -37,16 +37,13 @@ bike - sensor - microcontroller - bluetooth.
 
 What do you need?
 
-Boards 
-Bluetooth 4.0  which supports Ble
-We suggest that you use a board that has BLE onboard.  Adafruit sell a few boards that include Bluetooth. Feather board.
+Bicycle
 
-I havent figured out support for but Arduino also makes a board the UNO 101 that includes bluetooth.
+The bicycle is the most important part of the project and there are several ways of doing.  The goal is to record the pedal motion of the user.  You could make an Arduino project with just a pushbutton and that would send a signal to your mobile device.  But a bike would be much more fun.
 
-A stationary bike. This was created to be a bicycle VR experience.
-
-You could make Arduino with a pushbutton and that would send a signal to your device.  But a bike would be much more fun.
-depending on how popular this is I will place a few tutorials on how to convert different bike type to work with cycleVR
+Here are are few examples of bikes we converted for CycleVR.
+[Upright Bike](https://github.com/3lbsadmin/CycleVR/wiki/Upright-Bike-with-Pulse)
+[Folding Exercise Peddler](https://github.com/3lbsadmin/CycleVR/wiki/Folding-Exercise-Peddler)
 
 The sensor
 
@@ -66,13 +63,20 @@ The inxepensive bikes with computers  you will find two wires that come from the
 
 Infrared Sensor
 
-   
 
 I will try to make a tutorial for using an infrared sensor in the future.  Please 
 Visit Paul Yan site has great instruction on how to get the wheel rotation of the bike using an Infrared Sensor.
 
 https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/
 
+
+Microcontroller
+Bluetooth 4.0  which supports Ble
+We suggest that you use a board that has BLE onboard.  Adafruit sell a few boards that include Bluetooth. Feather board.
+
+Support for the Arduino UNO 101 board is coming soon.
+
+A stationary bike. This was created to be a bicycle VR experience.
 
 
 
