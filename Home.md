@@ -51,6 +51,9 @@ depending on how popular this is I will place a few tutorials on how to convert 
 The sensor
 
 Hall Effect Sensor
+ Hall effect sensor is a common sensor you will find in most exercise bikes.  You will find examples pages.   
+
+The inxepensive bikes with computers  you will find two wires that come from the wheel.  usually this is connected to a hall effect sensor.  
 
 <table style="height: 150px;" width="500">
 <tbody>
@@ -63,7 +66,7 @@ Hall Effect Sensor
 
 Infrared Sensor
 
-There are two types of sensors you can use.  Hall effect sensor is a common sensor you will find in most exercise bikes.   
+   
 
 I will try to make a tutorial for using an infrared sensor in the future.  Please 
 Visit Paul Yan site has great instruction on how to get the wheel rotation of the bike using an Infrared Sensor.
