@@ -5,6 +5,8 @@ An Exercise peddler
 
 Cost 25 dollars
 
+The one fault to this is the crankarm to pedals are short and not really great for adults.
+
 https://www.amazon.com/Drive-Medical-Exercise-Electronic-RTL10273/dp/B002VWJYSE/ref=sr_1_22?s=exercise-and-fitness&ie=UTF8&qid=1488245182&sr=1-22&keywords=exercise+bike
 
 
