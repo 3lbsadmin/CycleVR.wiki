@@ -39,14 +39,13 @@ What do you need?
 
 Boards 
 Bluetooth 4.0  which supports Ble
-I perfered to get a board that included BLE.  Adafruit sell a few boards that include Bluetooth. Feather board.
-Arduino also makes a board the UNO 101 that includes bluetooth.   Include support for both these boards.  
+We suggest that you use a board that has BLE onboard.  Adafruit sell a few boards that include Bluetooth. Feather board.
+
+I havent figured out support for but Arduino also makes a board the UNO 101 that includes bluetooth.
 
 A stationary bike. This was created to be a bicycle VR experience.
 
-
 You could make Arduino with a pushbutton and that would send a signal to your device.  But a bike would be much more fun.
-
 depending on how popular this is I will place a few tutorials on how to convert different bike type to work with cycleVR
 
 The sensor
