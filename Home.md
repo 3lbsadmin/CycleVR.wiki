@@ -43,9 +43,8 @@ Bicycle
 
 The bicycle is the most important part of the project and there are several ways of doing.  The goal is to record the pedal motion of the user.  You could make an Arduino project with just a pushbutton and that would send a signal to your mobile device.  But a bike would be much more fun.
 
-Here are few examples of bikes we converted for CycleVR.\r
-[Upright Bike](https://github.com/3lbsadmin/CycleVR/wiki/Upright-Bike-with-Pulse)\r
-[Folding Exercise Peddler](https://github.com/3lbsadmin/CycleVR/wiki/Folding-Exercise-Peddler)\r
+
+<p>Here are few examples of bikes we converted for CycleVR.<br /><a href="https://github.com/3lbsadmin/CycleVR/wiki/Upright-Bike-with-Pulse">Upright Bike</a><br /><a href="https://github.com/3lbsadmin/CycleVR/wiki/Folding-Exercise-Peddler">Folding Exercise Peddler</a></p>
 
 ***
 
