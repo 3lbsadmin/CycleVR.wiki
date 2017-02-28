@@ -2,3 +2,6 @@
 
 This bike is easy to find most popular bike
 
+
+
+Tip: Isopropyl Alcohol or Rubbing Alcohol is great to loosen hot glue from circuit boards!
