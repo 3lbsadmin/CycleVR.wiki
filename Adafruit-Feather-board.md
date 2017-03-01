@@ -1,5 +1,6 @@
 Feather Development board
 
+![feathers board image](http://www.eddiecarbin.com/wp/wp-content/uploads/2017/02/adafruit_products_2821_iso_demo_01_ORIG.jpg)
 
 What I liked about the board is that it had everything we need.  Its supports a Lipo battery so i didnt have to attach a power cable to the exercise bike!
 
