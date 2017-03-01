@@ -2,7 +2,7 @@
 
 Do you have a stationary bike sitting in your garage? Have an itch to tinker? SkyCycle was built for the Maker community. With any Arduino compatible microcontroller, you can convert any stationary bike into a game controller! There are several ways to convert a bicycle into a game controller for one of our CycleVR game.   
 <p><img src="http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/bike_group_web.png" alt="" width="674" height="421" />&nbsp;</p>
-I have created two VR cycle games that you can play on your exercise bike. 
+We have created two VR cycle games that you can play on an exercise bike.  A stationary bike. This was created to be a bicycle VR experience.
 
 <table width="335">
 <tbody>
@@ -75,12 +75,9 @@ https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/
 ***
 
 Microcontroller
-Bluetooth 4.0  which supports Ble
+
 We suggest that you use a board that has BLE onboard.  Adafruit sells a few boards that include Bluetooth. Feather board.
 
 Support for the Arduino UNO 101 board is coming soon.
 
-A stationary bike. This was created to be a bicycle VR experience.
-
-
-
+<p>Board setup CycleVR.<br /><a href="https://github.com/3lbsadmin/CycleVR/wiki/Adafruit-Feather-board">Adafruit Feather 32u4 board</a><br /><a href="https://github.com/3lbsadmin/CycleVR/wiki/Arduino-101">Arduino 101 board</a></p>
