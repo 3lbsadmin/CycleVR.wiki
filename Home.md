@@ -11,7 +11,7 @@ We have created two VR cycle games that you can play on an exercise bike.  A sta
 <td>
 <h1><strong>SkyCycle VR</strong></h1>
 <p><a href="https://play.google.com/store/apps/details?id=com.threepounds.skycycle">Android Download Here!</a></p>
-<p>IOS Coming Soon!</p>
+<p><a href="https://itunes.apple.com/pw/app/sky-cycle-vr/id1209324640?mt=8">IOS Download Here!</a></p>
 </td>
 </tr>
 <tr>
