@@ -1,6 +1,6 @@
 **Welcome to the CycleVR wiki!**
 
-Do you have a stationary bike sitting in your garage? Have an itch to tinker? SkyCycle was built for the Maker community. With any Arduino compatible microcontroller, you can convert any stationary bike into a game controller! There are several ways to convert a bicycle into a game controller for one of our CycleVR game.   
+Do you have a stationary bike sitting in your garage? Have an itch to tinker? CycleVR games were built for the Maker community. With any Arduino compatible microcontroller, you can convert any stationary bike into a game controller! There are several ways to convert a bicycle into a game controller for one of our CycleVR game.   
 <p><img src="http://www.eddiecarbin.com/wp/wp-content/uploads/2017/01/bike_group_web.png" alt="" width="674" height="421" />&nbsp;</p>
 We have created two VR cycle games that you can play on an exercise bike.  A stationary bike. This was created to be a bicycle VR experience.
 
